@@ -4,7 +4,7 @@ A tiny, mobile-friendly web app for taking meeting minutes on the spot. Tap a bu
 
 No sign-up, no backend, no build step. It is plain HTML, CSS, and JavaScript.
 
-**Live demo:** coming soon
+**Live demo:** https://quick-motm.vercel.app
 
 ## Screenshots
 
